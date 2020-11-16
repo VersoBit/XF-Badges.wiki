@@ -2,15 +2,23 @@
 Reward your users with collectible badges, and control how your users get them.
 
 
-## Automatic Installation 
-Upload `.zip` to your XenForo board using the `Install/upgrade from archive` button in `ACP:Addons (admin.php?add-ons)`.
+## Automatic Installation (with .zip)
+Upload `.zip` to your XenForo forum using the `Install/upgrade from archive` button in `ACP:Addons (admin.php?add-ons)`.
+
+## Manual Install/Upgrade (with Git - Working with the developer copy, not recommended for production]
+This method allows you to `checkout` a copy of the repo from github and upgrade via command line.
+1. Connect to your server via SSH
+2. `cd /path/to/xenforo/src/addons`
+3. `git clone https://github.com/VersoBit/XF-Badges.git CMTV/Badges`
+4. Navigate to your forums ACP.
+5. Install `[VersoBit] Badges` in `ACP:Addons (admin.php?add-ons)`.
 
 ## Manual Installation Method
 1. Download the desired version of the Addon.
 2. Extract `.zip` contents.
 3. Upload the contents of `upload` to the root folder of your XenForo Installation.
 4. Navigate to your forums ACP.
-5. Install `[VersoBit] Badges`.
+5. Install `[VersoBit] Badges` in `ACP:Addons (admin.php?add-ons)`.
 
 ## Uninstall 
 1. Uninstall `[VersoBit] Badges` from `ACP:Addons (admin.php?add-ons)`.
