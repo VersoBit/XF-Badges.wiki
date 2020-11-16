@@ -8,7 +8,7 @@ Toggling this setting on will prevent emails from being sent to your users when 
 **_Enabling this function will override your users preferences - disabling all emails (for badges)._**
 
 
-## Activity Interval
+## Cron Activity Interval
 **Default**: `2 Hours`
 
 **Intervals Available**: `15 Minutes`, `30 Minutes`, `45 Minutes`, `1 Hour`, `2 Hours`, `3 Hours`, `6 Hours`, `12 Hours`, `1 Day`, `2 Days`, `3 Days`, `4 Days`, `5 Days`, `6 Days`, `1 Week`, `2 Weeks`, `Disabled`
