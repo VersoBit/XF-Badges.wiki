@@ -19,7 +19,7 @@ Upload `.zip` to your XenForo board using the `Install/upgrade from archive` but
 4. (optional) If you do not have any other `CMTV` addons installed, you can also remove the `CMTV` folder in `/src/addons`
 
 ## Getting Started
-1. Configure the Global Settings in `ACP:Options:[VersoBit] Badges (admin.php?add-ons/CMTV-Badges/options)` [Wiki]
+1. Configure the Global Settings in `ACP:Options:[VersoBit] Badges (admin.php?add-ons/CMTV-Badges/options)` [[Wiki](https://github.com/VersoBit/XF-Badges/wiki/Global-Settings)]
 
 
 ## Additional Notes
