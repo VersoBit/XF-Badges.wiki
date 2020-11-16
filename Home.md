@@ -16,8 +16,8 @@ Upload `.zip` to your XenForo forum using the `Install/upgrade from archive` but
 This method allows you to `checkout` a copy of the repo from github and upgrade via command line. It is not recommended for production forums unless you follow version tags on `master`.
 1. Connect to your server via SSH
 2. `cd /path/to/xenforo/src/addons`
-3a. For `master` copy: `git clone https://github.com/VersoBit/XF-Badges.git CMTV/Badges`
-3b. For a specific version: `git clone -b 'v1.0.7' https://github.com/VersoBit/XF-Badges.git CMTV/Badges`
+3. **For `master` copy**: `git clone https://github.com/VersoBit/XF-Badges.git CMTV/Badges`
+3. **For a specific version**: `git clone -b 'v1.0.7' https://github.com/VersoBit/XF-Badges.git CMTV/Badges`
 4. Navigate to your forums ACP.
 5. Install `[VersoBit] Badges` in `ACP:Addons (admin.php?add-ons)`.
 
