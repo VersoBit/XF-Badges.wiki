@@ -1,6 +1,6 @@
 There are currently two global settings available to help you control how Badges functions on your forum.
 
-## Global Email Disable
+## Disable Email Notifications Globally
 **Default**: `Disabled (Unchecked)`
 
 Toggling this setting on will prevent emails from being sent to your users when they are awarded a badge via cron.
