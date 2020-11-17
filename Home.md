@@ -40,4 +40,4 @@ This method allows you to `checkout` a copy of the repo from github and upgrade 
 
 
 ## Additional Notes
--- todo
+As this project is developed further, the Wiki will be updated with additional guides. Please be patient :)
