@@ -1,3 +1,4 @@
+![Badges By VersoBit](https://repository-images.githubusercontent.com/312907262/fe598200-2847-11eb-8ca9-941817bbe73a)
 # Welcome to the XF-Badges Wiki!
 Reward your users with collectible badges, and control how your users get them.
 
