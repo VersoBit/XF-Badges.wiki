@@ -18,3 +18,12 @@ Changing this interval increases or decreases the scope of users that will be ch
 _The longer the duration, the bigger the impact on performance._
 
 **Disabling the activity interval is not recommended as it will search your entire user database whenever the cron is triggered.**
+
+## Sort Order
+**Default**: `Most Recent Badges`
+
+**Options Available**: `Most Recent Badges`, `Random`, and `Disabled`
+
+Changing this setting will affect how badges are displayed on your forums. Users must manually feature their own badges (if they wish), otherwise you define how the badges will display.
+
+These parameters are controlled by the users permissions (including how many to display)
