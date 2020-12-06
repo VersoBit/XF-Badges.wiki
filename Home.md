@@ -25,7 +25,7 @@ This method allows you to `checkout` a copy of the repo from github and upgrade 
 ### Use a Specific Version
 1. Connect to your server via SSH
 2. `cd /path/to/xenforo/src/addons`
-3. `git clone -b 'v1.0.7' https://github.com/VersoBit/XF-Badges.git CMTV/Badges` 
+3. `git clone -b 'v2.0.0' https://github.com/VersoBit/XF-Badges.git CMTV/Badges` 
 4. Navigate to your forums ACP.
 5. Install `[VersoBit] Badges` in `ACP:Addons (admin.php?add-ons)`.
 
