@@ -1,6 +1,8 @@
 # API Endpoints
 Here lies the documentation for extensions applied to the XenForo API.
 
+### **THE API FUNCTIONS HAVE NOT BEEN ADDED YET, THIS IS PURELY FOR DOCUMENTATION PURPOSES**
+
 ***
 
 ### `badges:give`
