@@ -22,7 +22,7 @@ _The longer the duration, the bigger the impact on performance._
 ## Sort Order
 **Default**: `Most Recent Badges`
 
-**Options Available**: `Most Recent Badges`, `Random`, and `Disabled`
+**Options Available**: `Most Recent Badges`, `Oldest`, and `Disabled`
 
 Changing this setting will affect how badges are displayed on your forums. Users must manually feature their own badges (if they wish), otherwise you define how the badges will display.
 
